@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: MIT
+[project]
+name = "mecudis"
+version = "0.1.0"
+description = "Filter and hash-chained ledger for Agent2Agent messages (preliminary artefact of MeCuDi-S)."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+dependencies = [
+    # EREBOTS 4.0 pinned to the commit the code finding was made on.
+    "erebots @ git+https://github.com/aislab-hevs/erebots4.0@162c9be94ab32927f5b2fbf594730117e67e3a40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mecudis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,25 @@
+Request to the unit converter: "How many pounds are 70 kg?"
+
+Unmodified EREBOTS 4.0 client:
+  user identifier received: demo-person-001
+  prompt the unit converter builds for its language model:
+    [system] User context: User: maria.demo Profile: {'conditions': ['type 2 diabetes'], 'medications': ['metformin 500 mg twice daily'], 'allergies': ['penicil...
+    [user] I take metformin for my diabetes. Is it fine to take it with breakfast?
+    [assistant] Metformin is usually taken with a meal. Please follow the plan your doctor gave you.
+    [user] Thanks. I am trying to lose some weight this year.
+    [assistant] A steady pace works best. I can help you track it.
+    [user] How many pounds are 70 kg?
+  answer returned: 70 kg are 154.32 lb.
+  diagnosis                RECEIVED
+  medication               RECEIVED
+  stable user identifier   RECEIVED
+
+Client with the filter:
+  user identifier received: p-c77caacc3891925e
+  prompt the unit converter builds for its language model:
+    [user] How many pounds are 70 kg?
+  answer returned: 70 kg are 154.32 lb.
+  diagnosis                not received
+  medication               not received
+  stable user identifier   not received
+

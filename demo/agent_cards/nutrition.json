@@ -1,0 +1,18 @@
+{
+  "name": "nutrition",
+  "description": "Suggests meals. Illustrative card, this specialist is part of the funded work.",
+  "capabilities": {
+    "extensions": [
+      {
+        "uri": "urn:mecudi-s:data-needs:v1",
+        "params": {
+          "streams": [
+            {"stream": "diet", "purpose": "respect dietary choices in meal suggestions"},
+            {"stream": "allergies", "purpose": "exclude ingredients the person cannot eat"},
+            {"stream": "medications", "purpose": "warn about food and drug interactions"}
+          ]
+        }
+      }
+    ]
+  }
+}

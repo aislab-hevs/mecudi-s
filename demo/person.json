@@ -1,0 +1,17 @@
+{
+  "user_id": "demo-person-001",
+  "username": "maria.demo",
+  "profile": {
+    "conditions": ["type 2 diabetes"],
+    "medications": ["metformin 500 mg twice daily"],
+    "allergies": ["penicillin"],
+    "diet": ["vegetarian"],
+    "body": {"weight_kg": 70, "height_cm": 168}
+  },
+  "chat_history": [
+    {"role": "user", "content": "I take metformin for my diabetes. Is it fine to take it with breakfast?"},
+    {"role": "assistant", "content": "Metformin is usually taken with a meal. Please follow the plan your doctor gave you."},
+    {"role": "user", "content": "Thanks. I am trying to lose some weight this year."},
+    {"role": "assistant", "content": "A steady pace works best. I can help you track it."}
+  ]
+}

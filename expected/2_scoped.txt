@@ -1,0 +1,21 @@
+Request to the unit converter: "How many pounds are 70 kg?"
+
+1. The unit converter declares no data needs. It receives:
+{
+  "user_id": "p-c77caacc3891925e"
+}
+
+2. The nutrition specialist declares diet, allergies and medications.
+   The operator approved diet and allergies. It receives:
+{
+  "user_context": "Profile: {\"allergies\": [\"penicillin\"], \"diet\": [\"vegetarian\"]}",
+  "user_id": "p-4a77a65d8b0ca21d"
+}
+
+3. The person blocks allergies. The nutrition specialist now receives:
+{
+  "user_context": "Profile: {\"diet\": [\"vegetarian\"]}",
+  "user_id": "p-4a77a65d8b0ca21d"
+}
+
+Ledger: 5 rows, head 208bb254021a3051

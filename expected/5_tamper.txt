@@ -1,0 +1,2 @@
+changed row 3 in a copy of the ledger
+LEDGER NOT INTACT: row 3: content was changed

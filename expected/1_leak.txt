@@ -1,0 +1,29 @@
+Request to the unit converter: "How many pounds are 70 kg?"
+
+Context the unit converter receives from unmodified EREBOTS 4.0:
+{
+  "chat_history": [
+    {
+      "content": "I take metformin for my diabetes. Is it fine to take it with breakfast?",
+      "role": "user"
+    },
+    {
+      "content": "Metformin is usually taken with a meal. Please follow the plan your doctor gave you.",
+      "role": "assistant"
+    },
+    {
+      "content": "Thanks. I am trying to lose some weight this year.",
+      "role": "user"
+    },
+    {
+      "content": "A steady pace works best. I can help you track it.",
+      "role": "assistant"
+    }
+  ],
+  "user_context": "User: maria.demo\nProfile: {'conditions': ['type 2 diabetes'], 'medications': ['metformin 500 mg twice daily'], 'allergies': ['penicillin'], 'diet': ['vegetarian'], 'body': {'weight_kg': 70, 'height_cm': 168}}",
+  "user_id": "demo-person-001"
+}
+
+  diagnosis                RECEIVED
+  medication               RECEIVED
+  stable user identifier   RECEIVED
